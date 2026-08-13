@@ -56,14 +56,14 @@ const Footer = () => {
                 </div>
 
                 <div className={styles.infoItem}>
-                    <a href="mailto:info@aquamarina.com" className={styles.iconLink}>
+                    <a href="mailto:help.aquamarinapark@gmail.com" className={styles.iconLink}>
                         <div className={styles.icon}>
                             <FaEnvelope />
                         </div>
                     </a>
                     <h4>Email</h4>
-                    <a href="mailto:info@aquamarina.com" className={styles.emailLink}>
-                        info@aquamarina.com
+                    <a href="mailto:help.aquamarinapark@gmail.com" className={styles.emailLink}>
+                        help.aquamarinapark@gmail.com
                     </a>
                 </div>
             </div>

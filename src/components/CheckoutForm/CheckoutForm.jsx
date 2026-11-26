@@ -95,7 +95,7 @@ const CheckoutForm = () => {
         }
 
         // 🔥 Step 1: Create order from backend
-        const orderRes = await fetch("https://aquamarina-backend-ayfs.onrender.com/create-order", {
+        const orderRes = await fetch("https://api.aquamarinapark.in/create-order", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
@@ -121,7 +121,7 @@ const CheckoutForm = () => {
 
             handler: async function (response) {
 
-                const verifyRes = await fetch("https://aquamarina-backend-ayfs.onrender.com/verify-payment", {
+                const verifyRes = await fetch("https://api.aquamarinapark.in/verify-payment", {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json",

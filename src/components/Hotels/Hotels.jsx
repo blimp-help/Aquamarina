@@ -63,7 +63,7 @@ const Hotels = () => {
         setLoading(true); // start loader
 
         const res = await fetch(
-          "https://aquamarina-backend-ayfs.onrender.com/rooms/get-rooms"
+          "https://api.aquamarinapark.in/rooms/get-rooms"
         );
 
         const data = await res.json();
@@ -137,7 +137,7 @@ const Hotels = () => {
 
   const handleDateChange = (id, value) => {
     const updatedDates = { ...dates, [id]: value };
-    
+
     // If check-in changed, ensure check-out is at least one day after
     if (id.startsWith("in-")) {
       const roomId = id.replace("in-", "");
@@ -320,7 +320,7 @@ const Hotels = () => {
     try {
       // ✅ check availability first
       const res = await fetch(
-        "https://aquamarina-backend-ayfs.onrender.com/rooms/check-room-availability",
+        "https://api.aquamarinapark.in/rooms/check-room-availability",
         {
           method: "POST",
           headers: {
